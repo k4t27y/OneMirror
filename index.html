@@ -14,7 +14,7 @@
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--night);font:18px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,figure{margin:0}h1,h2{font-weight:700;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
-h1{font-size:clamp(38px,4.3vw,64px)}h2{font-size:clamp(32px,4.2vw,54px)}h3{font-size:21px;line-height:1.25;font-weight:600}
+h1{font-size:clamp(36px,3.9vw,60px)}h2{font-size:clamp(32px,4.2vw,54px)}h3{font-size:21px;line-height:1.25;font-weight:600}
 p{max-width:58ch}a{color:inherit;text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--night);outline-offset:3px}
 .btn{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;background:var(--night);color:#fff;font:600 18px "Familjen Grotesk",sans-serif;text-decoration:none;border:0;border-radius:4px;cursor:pointer}.btn svg{width:26px;height:26px;flex:none;margin:0 10px 0 -4px}
@@ -36,39 +36,58 @@ html[data-l=pl] [lang=en],html[data-l=en] [lang=pl]{display:none!important}
 <symbol id="city" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="url(#g3)" d="M0 0h60v60H0z"/><circle cx="46" cy="12" r="5" fill="#fff3d0"/><path fill="#141c3d" d="M0 34h9V22h11v10h6V16h10v14h7V26h9v10h8v24H0z"/><path fill="#ffd166" d="M12 26h2v3h-2zm4 0h2v3h-2zm-4 7h2v3h-2zm17-12h2v3h-2zm0 7h2v3h-2zm4-3h2v3h-2zm13 6h2v3h-2zm-24 9h2v3h-2zm30 2h2v3h-2zM5 40h2v3H5z"/></symbol>
 <symbol id="cat" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#ffe0b8" d="M0 0h60v60H0z"/><path fill="#7a5a48" d="M0 47h60v13H0z"/><path fill="#e78a3e" d="M14 52c0-14 6-19 16-19s16 5 16 19z"/><path fill="#e78a3e" d="m17 13 8 5h10l8-5v16a13 11 0 0 1-26 0z"/><path fill="#c96d28" d="M29 18h2v6h-2zm-5 1h1.6v4H24zm10.4 0H36v4h-1.6z"/><circle cx="25" cy="28" r="2" fill="#2a1c14"/><circle cx="35" cy="28" r="2" fill="#2a1c14"/><path fill="#fff" d="M26 32h8l-4 5z"/></symbol>
 <symbol id="snow" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#9cc9ea" d="M0 0h60v60H0z"/><path fill="#fff" d="M0 42q20-10 60-2v20H0z"/><path fill="#1f6b52" d="m20 8 12 16h-6l9 12H5l9-12H8z"/><path fill="#2c8566" d="m45 20 8 11h-4l7 9H34l7-9h-4z"/><path fill="#6b4632" d="M18 36h4v8h-4zm25 4h3v6h-3z"/><path fill="#fff" d="m20 8 5 7-5-2-5 2zM6 14h2v2H6zm32-6h2v2h-2zm14 6h2v2h-2zM34 28h2v2h-2zM4 30h2v2H4z"/></symbol>
-<symbol id="cake" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#ff8fa8" d="M0 0h60v60H0z"/><path fill="#ffdbe3" d="M0 46h60v14H0z"/><path fill="#8b4a2f" d="M12 30h36v18H12z"/><path fill="#fff6e6" d="M12 26h36v8q-3 5-6 0t-6 0-6 0-6 0-6 0-6 0z"/><path fill="#3b82c4" d="M20 15h3v11h-3zm8.500 0h3v11h-3zM37 15h3v11h-3z"/><path fill="#ffd23f" d="M21.500 8q3 4 0 6-3-2 0-6zm8.500 0q3 4 0 6-3-2 0-6zm8.500 0q3 4 0 6-3-2 0-6z"/></symbol></defs></svg>
+<symbol id="cake" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#ff8fa8" d="M0 0h60v60H0z"/><path fill="#ffdbe3" d="M0 46h60v14H0z"/><path fill="#8b4a2f" d="M12 30h36v18H12z"/><path fill="#fff6e6" d="M12 26h36v8q-3 5-6 0t-6 0-6 0-6 0-6 0-6 0z"/><path fill="#3b82c4" d="M20 15h3v11h-3zm8.500 0h3v11h-3zM37 15h3v11h-3z"/><path fill="#ffd23f" d="M21.500 8q3 4 0 6-3-2 0-6zm8.500 0q3 4 0 6-3-2 0-6zm8.500 0q3 4 0 6-3-2 0-6z"/></symbol>
+<symbol id="tent" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#24406e" d="M0 0h60v60H0z"/><path fill="#fff3d0" d="M10 10h2v2h-2zM24 6h2v2h-2zm20 8h2v2h-2zM52 6h2v2h-2z"/><path fill="#1d5a45" d="M0 40l8-14 8 14 6-10 6 10h32v20H0z"/><path fill="#ff8a3d" d="M12 50 32 22l20 28z"/><path fill="#8f3d14" d="M26 50l6-16 6 16z"/><path fill="#2f7a55" d="M0 50h60v10H0z"/></symbol>
+<symbol id="balloon" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#bfe8ff" d="M0 0h60v60H0z"/><path fill="#fff" d="M4 44h16v4H4zm34-32h16v4H38z"/><path fill="#ff5a5f" d="M14 23a16 16 0 0 1 32 0c0 9-8 15-12 19h-8c-4-4-12-10-12-19z"/><path fill="#ffd23f" d="M25 8.500c-4 8-4 24 2 33.500h6c6-9.500 6-25.500 2-33.500q-5-2-10 0z"/><path fill="#8b5a34" d="M26 46h8v7h-8z"/></symbol>
+<symbol id="flower" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#d9f2c4" d="M0 0h60v60H0z"/><path fill="#3f8f4f" d="M28.500 32h3v28h-3zM30 50q-12-2-13-11 12 1 13 11zm0-3q12-2 13-11-12 1-13 11z"/><circle cx="30" cy="12" r="7.500" fill="#ff6fa3"/><circle cx="39.5" cy="18.5" r="7.500" fill="#ff6fa3"/><circle cx="36" cy="29" r="7.500" fill="#ff6fa3"/><circle cx="24" cy="29" r="7.500" fill="#ff6fa3"/><circle cx="20.5" cy="18.5" r="7.500" fill="#ff6fa3"/><circle cx="30" cy="21.500" r="6" fill="#ffd23f"/></symbol>
+<symbol id="light" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#ffd9b0" d="M0 0h60v60H0z"/><path fill="#fff2c4" d="M34 16 60 6v18z"/><path fill="#3a7ca5" d="M0 46h60v14H0z"/><path fill="#5c4a42" d="M12 50q14-10 34 0v10H12z"/><path fill="#fff" d="M24 22h12l3 26H21z"/><path fill="#d7263d" d="M23.200 29h13.600l.7 6h-15zM22 41h16l.7 6H21.300z"/><path fill="#22324f" d="M25 14h10v8H25zM23 21h14v2H23zM30 8l6 6H24z"/><path fill="#ffd23f" d="M28 15.500h4v5h-4z"/></symbol>
+<symbol id="pizza" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#7a4a30" d="M0 0h60v60H0z"/><circle cx="30" cy="30" r="24" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#d9903d"/><circle cx="30" cy="30" r="17" fill="#ffd257"/><circle cx="24" cy="22" r="3.500" fill="#d13a2e"/><circle cx="37" cy="24" r="3.500" fill="#d13a2e"/><circle cx="22" cy="34" r="3.500" fill="#d13a2e"/><circle cx="33" cy="38" r="3.500" fill="#d13a2e"/><circle cx="41" cy="34" r="3.500" fill="#d13a2e"/><path fill="#3f8f4f" d="M29 27h4v2h-4zM27 40h4v2h-4zM38 29h3v2h-3z"/></symbol>
+<symbol id="bike" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#ffe28a" d="M0 0h60v60H0z"/><path fill="#e9b949" d="M0 46h60v14H0z"/><g fill="none" stroke="#22324f" stroke-width="2.500"><circle cx="17" cy="39" r="9"/><circle cx="43" cy="39" r="9"/></g><path fill="none" stroke="#d7263d" stroke-width="3" stroke-linejoin="round" d="M17 39l8-16h13l5 16M25 23l5 16h-13m13 0 8-16"/><path fill="#22324f" d="M21 19h8v3h-8zM36 17h8v3h-5l1 4h-3z"/></symbol>
+<symbol id="dog" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#c7e3ff" d="M0 0h60v60H0z"/><path fill="#7fb069" d="M0 48h60v12H0z"/><path fill="#f3e3cf" d="M14 60c0-14 6-20 16-20s16 6 16 20z"/><path fill="#f3e3cf" d="M18 20q12-10 24 0v14q-12 14-24 0z"/><path fill="#8a5a3c" d="M18 18q-9 2-8 18 7 1 9-8zm24 0q9 2 8 18-7 1-9-8z"/><circle cx="25" cy="26" r="2" fill="#22180f"/><circle cx="35" cy="26" r="2" fill="#22180f"/><path fill="#22180f" d="M26.500 31h7l-3.500 4z"/><path fill="#ff7d90" d="M28 36h4v4q-2 2-4 0z"/></symbol>
+<symbol id="fire" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#131a3a" d="M0 0h60v60H0z"/><g fill="none" stroke-width="2" stroke-linecap="round"><path stroke="#ffd23f" d="M22 8v7m0 10v7m-12-12h7m10 0h7M13.500 11.500l5 5m7 7 5 5m0-17-5 5m-7 7-5 5"/><path stroke="#ff6fa3" d="M44 22v5m0 7v5m-8.500-8.500h5m7 0h5M38 24.500l3.500 3.500m5 5 3.500 3.500m0-12-3.500 3.500m-5 5-3.500 3.500"/></g><path fill="#0a0f24" d="M0 48h8v-6h8v6h6v-9h10v9h7v-5h9v5h12v12H0z"/></symbol>
+<symbol id="autumn" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#f6d9a8" d="M0 0h60v60H0z"/><path fill="#c9772b" d="M0 48h60v12H0z"/><path fill="#6b4632" d="M28 30h5v20h-5z"/><circle cx="30" cy="20" r="13" fill="#e2571e"/><circle cx="19" cy="27" r="8.500" fill="#f08a24"/><circle cx="41" cy="27" r="8.500" fill="#c8401a"/><path fill="#f08a24" d="M12 44h3v2h-3zm32-3h3v2h-3zm6 10h3v2h-3zM18 53h3v2h-3z"/></symbol>
+<symbol id="rainbow" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#a9dcff" d="M0 0h60v60H0z"/><g fill="none" stroke-width="4"><path stroke="#ff5a5f" d="M8 46a22 22 0 0 1 44 0"/><path stroke="#ffb03a" d="M12 46a18 18 0 0 1 36 0"/><path stroke="#ffe45c" d="M16 46a14 14 0 0 1 28 0"/><path stroke="#4cc38a" d="M20 46a10 10 0 0 1 20 0"/></g><path fill="#6cbf63" d="M0 46h60v14H0z"/><path fill="#fff" d="M3 42q0-6 6-6 3-5 8 0 5 0 5 6zm36 0q0-6 6-6 3-5 8 0 5 0 5 6z"/></symbol>
+<symbol id="coffee" viewBox="0 0 60 60" preserveAspectRatio="xMidYMid slice"><path fill="#e9d3bd" d="M0 0h60v60H0z"/><path fill="#a8764f" d="M0 44h60v16H0z"/><path fill="#fff" d="M14 26h26v14q0 8-8 8H22q-8 0-8-8z"/><path fill="none" stroke="#fff" stroke-width="3" d="M40 30h4q4 0 4 5t-4 5h-4"/><path fill="#6b3f22" d="M16.500 26h21v4h-21z"/><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" d="M22 21q-3-4 0-7t0-6m10 13q-3-4 0-7t0-6"/></symbol>
+</defs></svg>
 
 <style>
 #top{min-height:min(100svh,900px);background:linear-gradient(90deg,var(--phone) 50%,var(--cloud) 50%)}
 header{position:absolute;inset:0 0 auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:76px}header>*{padding:0 max(5vw,18px)}header>:last-child{padding-left:clamp(24px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{display:flex;align-items:center;gap:9px;font:700 21px var(--mono);text-decoration:none}.logo span{background:var(--night);border-radius:8px;padding:5px 6px 4px;display:block}.logo img{width:34px;height:auto;display:block}
 nav{display:flex;gap:22px}nav a{text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
-.lang{display:flex;margin-left:auto}.lang button{min-width:44px;min-height:44px;border:0;background:none;color:var(--night);font:600 16px "Familjen Grotesk",sans-serif;cursor:pointer;border-radius:4px}.lang [aria-pressed=true]{background:var(--night);color:#fff}
+header>:first-child{display:flex;align-items:center;gap:28px;padding-right:12px}header nav{gap:18px;font-size:17px}header>:last-child{justify-content:flex-end}.cup{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;background:#ffa552;color:#3a1c05;border-radius:4px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}.cup svg{width:19px;height:19px;flex:none}.sml{display:none}
+.lang{display:flex}.lang button{min-width:44px;min-height:44px;border:0;background:none;color:var(--night);font:600 16px "Familjen Grotesk",sans-serif;cursor:pointer;border-radius:4px}.lang [aria-pressed=true]{background:var(--night);color:#fff}
 .side{padding:104px clamp(24px,4vw,64px) 48px;display:flex;flex-direction:column;gap:24px;justify-content:center}#tel{padding-left:max(5vw,18px);background:var(--phone)}#od{padding-right:max(5vw,18px);background:var(--cloud);justify-content:flex-start}
 .get{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}.get b{font-weight:600}.req{margin-top:-8px}.req p{font-weight:600}.req ul{margin:2px 0 0;padding-left:20px}
 figure{position:relative;overflow:hidden;background:#fff}figure svg{display:block;width:100%;aspect-ratio:1}figure b{position:absolute;right:0;bottom:0;padding:1px 4px;font:16px/1.15 VT323,monospace;color:#ffb84d;background:#121826}
 .cam{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:10px}
 #shot{width:84px;height:84px;border-radius:50%;border:5px solid var(--night);background:#fff;cursor:pointer;box-shadow:inset 0 0 0 5px var(--phone);transition:transform .12s}#shot:active{transform:scale(.92)}
+.x{position:absolute;right:0;top:0;width:30px;height:30px;padding:0;border:0;background:none;cursor:pointer}.x::before{content:"";position:absolute;right:3px;top:3px;width:17px;height:17px;border-radius:4px;background:#d3132b}.x::after{content:"";position:absolute;right:6.500px;top:6.500px;width:10px;height:10px;background:linear-gradient(45deg,transparent 42%,#fff 42% 58%,transparent 58%),linear-gradient(-45deg,transparent 42%,#fff 42% 58%,transparent 58%)}.x:hover::before{background:#a30c1f}figure:has(.x:focus-visible){outline:3px solid var(--night)}
+.bye{outline:3px solid #d3132b;outline-offset:-3px}#roll,.mo>div{min-height:49px;align-content:start}
+.both{display:grid;gap:10px;margin-top:4px}.both>p:first-child{font-size:20px;line-height:1.3;font-weight:600;max-width:40ch}.tg{display:flex;align-items:center;gap:12px;min-height:44px;width:100%;max-width:460px;padding:0;border:0;background:none;color:var(--night);font:500 17px/1.25 "Familjen Grotesk",sans-serif;text-align:left;cursor:pointer}.tg i{flex:none;width:44px;height:26px;border-radius:13px;border:2px solid var(--night);position:relative}.tg i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--night);transition:transform .15s}.tg[aria-checked=true] i{background:var(--night)}.tg[aria-checked=true] i::after{background:var(--cloud);transform:translateX(18px)}
 #roll{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.tip{font-weight:600}
 .yr{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding-bottom:12px;border-bottom:3px solid var(--night)}.yr h3{font-size:clamp(34px,3.6vw,50px);line-height:1;font-weight:700;letter-spacing:-.02em}
 .mo{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center}.mo i{font-style:normal;font-weight:600;font-size:22px}.mo>div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.mo figure b{font-size:14px;padding:0 3px}.mo.hit i{background:var(--night);color:#fff;text-align:center;margin-right:8px}
-@media(max-width:960px){nav{display:none}}
+@media(max-width:1239px){nav{display:none!important}}
 @media(max-width:820px){#top{min-height:0;background:none}header{min-height:66px;grid-template-columns:1fr auto}header>:last-child{padding-left:0}.side{padding:84px 18px 26px}#od{padding:24px 18px 34px;gap:16px}#shot{width:72px;height:72px}#roll b{font-size:14px;letter-spacing:-.04em;padding:0 3px}}
 </style>
 <section id="top" class="half">
-<header><div><a class="logo" href="#top"><span><img src="logo.png" alt="" width="250" height="192"></span>OneMirror</a></div><div><nav><a href="#lustro"><span lang="pl">Co robi</span><span lang="en">What it does</span></a><a href="#instalacja"><span lang="pl">Instalacja</span><span lang="en">Install</span></a><a href="#prywatnosc"><span lang="pl">Prywatność</span><span lang="en">Privacy</span></a><a href="#kontakt"><span lang="pl">Kontakt</span><span lang="en">Contact</span></a></nav><div class="lang" role="group" aria-label="Język / Language"><button id="lpl" aria-label="Polski">PL</button><button id="len" aria-label="English">EN</button></div></div></header>
+<header><div><a class="logo" href="#top"><span><img src="logo.png" alt="" width="250" height="192"></span>OneMirror</a><nav><a href="#lustro"><span lang="pl">Co robi</span><span lang="en">What it does</span></a><a href="#instalacja"><span lang="pl">Instalacja</span><span lang="en">Install</span></a><a href="#prywatnosc"><span lang="pl">Prywatność</span><span lang="en">Privacy</span></a><a href="#kontakt"><span lang="pl">Kontakt</span><span lang="en">Contact</span></a></nav></div><div><a class="cup" href="https://buycoffee.to/k4t27y" rel="noopener" aria-label="Buy me a coffee"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM16 11h1.500a2.500 2.500 0 0 1 0 5H16M8 3v3M12 3v3"/></svg><span class="big">Buy me a coffee</span><span class="sml">Coffee</span></a><div class="lang" role="group" aria-label="Język / Language"><button id="lpl" aria-label="Polski">PL</button><button id="len" aria-label="English">EN</button></div></div></header>
 <div class="side" id="tel">
-<h1><span lang="pl">Zrób kopię zdjęć w OneDrive i oczyść telefon</span><span lang="en">Back up photos to OneDrive and clean up your phone</span></h1>
+<h1><span lang="pl">Zrób szybką kopię w OneDrive i zdecyduj, czy oczyścić telefon</span><span lang="en">Make a quick backup to OneDrive and decide whether to clean up your phone</span></h1>
 <p><span lang="pl">OneMirror to aplikacja na Androida.<br>Kopiuje wybrane foldery telefonu do wybranych folderów w OneDrive, z opcją podziału na rok i miesiąc.<br>Zwolnij miejsce w telefonie: aplikacja usunie stare pliki, które mają już kopię.</span><span lang="en">OneMirror is an Android app.<br>It backs up the phone folders you choose to the OneDrive folders you choose, with an optional split by year and month.<br>Cleanup frees up space on the phone by removing old files that already have a backup.</span></p>
 <div class="get"><a class="btn" data-apk href="https://github.com/k4t27y/onemirror/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 2.500h10a1.500 1.500 0 0 1 1.500 1.500v16a1.500 1.500 0 0 1-1.500 1.500H7A1.500 1.500 0 0 1 5.500 20V4A1.500 1.500 0 0 1 7 2.500zM12 6.500v7M9 11l3 3 3-3M10 18h4"/></svg><span><span lang="pl">Pobierz APK</span><span lang="en">Download APK</span><span data-ver></span></span></a><b><span lang="pl">Za darmo.</span><span lang="en">Free.</span></b></div>
 <div class="req"><p><span lang="pl">Wymagania:</span><span lang="en">Requirements:</span></p><ul><li><span lang="pl">Android 11 lub nowszy</span><span lang="en">Android 11 or newer</span></li><li><span lang="pl">Prywatne konto Microsoft OneDrive</span><span lang="en">A personal Microsoft OneDrive account</span></li></ul></div>
-<div class="cam"><button id="shot" aria-label="Zrób zdjęcie / Take a photo" aria-describedby="tip"></button><div><p class="tip" id="tip"><span lang="pl">Zrób zdjęcie i zobacz, gdzie trafi.</span><span lang="en">Take a photo and see where it goes.</span></p><div id="roll" style="margin-top:8px"><figure><svg aria-hidden="true"><use href="#snow"/></svg><b>21.12.26</b></figure><figure><svg aria-hidden="true"><use href="#cat"/></svg><b>08.12.26</b></figure><figure><svg aria-hidden="true"><use href="#sea"/></svg><b>14.08.26</b></figure><figure><svg aria-hidden="true"><use href="#cake"/></svg><b>30.06.25</b></figure></div></div></div>
+<div class="cam"><button id="shot" aria-label="Zrób zdjęcie / Take a photo" aria-describedby="tip"></button><div><p class="tip" id="tip" aria-live="polite"><span lang="pl">Zrób zdjęcie albo usuń je czerwonym ×.</span><span lang="en">Take a photo, or delete one with the red ×.</span></p><div id="roll" style="margin-top:8px"><figure data-p="snow-211226"><svg aria-hidden="true"><use href="#snow"/></svg><b>21.12.26</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="cat-081226"><svg aria-hidden="true"><use href="#cat"/></svg><b>08.12.26</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="sea-140826"><svg aria-hidden="true"><use href="#sea"/></svg><b>14.08.26</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="cake-300625"><svg aria-hidden="true"><use href="#cake"/></svg><b>30.06.25</b><button class="x" aria-label="Usuń / Delete"></button></figure></div></div></div>
 </div>
 <div class="side" id="od" aria-label="OneDrive"><h2 style="font-size:24px;letter-spacing:0">OneDrive</h2>
-<div class="yr" data-y="2026"><h3>2026</h3><div class="mo" data-m="12"><i>12</i><div><figure><svg aria-hidden="true"><use href="#snow"/></svg><b>21.12</b></figure><figure><svg aria-hidden="true"><use href="#cat"/></svg><b>08.12</b></figure></div></div><div class="mo" data-m="08"><i>08</i><div><figure><svg aria-hidden="true"><use href="#sea"/></svg><b>14.08</b></figure><figure><svg aria-hidden="true"><use href="#sea"/></svg><b>13.08</b></figure><figure><svg aria-hidden="true"><use href="#city"/></svg><b>11.08</b></figure></div></div></div>
-<div class="yr" data-y="2025"><h3>2025</h3><div class="mo" data-m="06"><i>06</i><div><figure><svg aria-hidden="true"><use href="#cake"/></svg><b>30.06</b></figure><figure><svg aria-hidden="true"><use href="#cat"/></svg><b>22.06</b></figure></div></div></div>
-<div class="yr" data-y="2024"><h3>2024</h3><div class="mo" data-m="07"><i>07</i><div><figure><svg aria-hidden="true"><use href="#mtn"/></svg><b>19.07</b></figure><figure><svg aria-hidden="true"><use href="#mtn"/></svg><b>18.07</b></figure><figure><svg aria-hidden="true"><use href="#sea"/></svg><b>12.07</b></figure><figure><svg aria-hidden="true"><use href="#city"/></svg><b>03.07</b></figure></div></div></div>
-<p id="where" aria-live="polite" style="font-weight:600"></p>
+<div class="yr" data-y="2026"><h3>2026</h3><div class="mo" data-m="12"><i>12</i><div><figure data-p="snow-211226"><svg aria-hidden="true"><use href="#snow"/></svg><b>21.12</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="cat-081226"><svg aria-hidden="true"><use href="#cat"/></svg><b>08.12</b><button class="x" aria-label="Usuń / Delete"></button></figure></div></div><div class="mo" data-m="08"><i>08</i><div><figure data-p="sea-140826"><svg aria-hidden="true"><use href="#sea"/></svg><b>14.08</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="tent-130826"><svg aria-hidden="true"><use href="#tent"/></svg><b>13.08</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="balloon-110826"><svg aria-hidden="true"><use href="#balloon"/></svg><b>11.08</b><button class="x" aria-label="Usuń / Delete"></button></figure></div></div></div>
+<div class="yr" data-y="2025"><h3>2025</h3><div class="mo" data-m="06"><i>06</i><div><figure data-p="cake-300625"><svg aria-hidden="true"><use href="#cake"/></svg><b>30.06</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="flower-220625"><svg aria-hidden="true"><use href="#flower"/></svg><b>22.06</b><button class="x" aria-label="Usuń / Delete"></button></figure></div></div></div>
+<div class="yr" data-y="2024"><h3>2024</h3><div class="mo" data-m="07"><i>07</i><div><figure data-p="mtn-190724"><svg aria-hidden="true"><use href="#mtn"/></svg><b>19.07</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="light-180724"><svg aria-hidden="true"><use href="#light"/></svg><b>18.07</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="pizza-120724"><svg aria-hidden="true"><use href="#pizza"/></svg><b>12.07</b><button class="x" aria-label="Usuń / Delete"></button></figure><figure data-p="bike-030724"><svg aria-hidden="true"><use href="#bike"/></svg><b>03.07</b><button class="x" aria-label="Usuń / Delete"></button></figure></div></div></div>
+<div class="both"><p><span lang="pl">Utrzymaj porządek niezależnie od urządzenia. Ty decydujesz, czy usuwanie działa w dwie strony.</span><span lang="en">Keep things tidy on every device. You decide whether deleting works both ways.</span></p>
+<div><button class="tg" id="p2c" role="switch" aria-checked="true"><i></i><span><span lang="pl">Usunięte w telefonie znika też z OneDrive</span><span lang="en">Deleted on the phone, gone from OneDrive too</span></span></button>
+<button class="tg" id="c2p" role="switch" aria-checked="true"><i></i><span><span lang="pl">Usunięte w OneDrive znika też z telefonu</span><span lang="en">Deleted in OneDrive, gone from the phone too</span></span></button></div>
+<p id="where" aria-live="polite" style="font-weight:600;min-height:1.5em"><span lang="pl"></span><span lang="en"></span></p></div>
 </div></section>
 
 <style>
@@ -122,7 +141,7 @@ figure{position:relative;overflow:hidden;background:#fff}figure svg{display:bloc
 <style>
 /* Phones: smaller type so that lines break less often. Inputs stay at 16px, below that iOS zooms in. */
 @media(max-width:600px){body{font-size:15.5px;line-height:1.45}h1{font-size:clamp(26px,8vw,36px);line-height:1.06}h2{font-size:clamp(23px,6.8vw,30px);line-height:1.08}h3,.rows .half>:first-child{font-size:17.5px}.rows .top>:first-child{font-size:15.5px}
-.pad{padding:44px 16px}header>*{padding:0 16px}footer{padding-inline:16px}.side{padding-inline:16px!important;gap:18px}.btn{font-size:16px;min-height:50px;padding:0 18px}.get{gap:10px 14px}.lang button{font-size:15px}.yr h3{font-size:30px}.mo i{font-size:19px}
+.pad{padding:44px 16px}header>*{padding:0 16px}footer{padding-inline:16px}.side{padding-inline:16px!important;gap:18px}.btn{font-size:16px;min-height:50px;padding:0 18px}.get{gap:10px 14px}.lang button{font-size:15px;min-width:38px}header{column-gap:0}header>:last-child{gap:8px}.big{display:none}.sml{display:inline}.cup{padding:0 10px;font-size:15px;gap:6px}.logo{font-size:18px;gap:7px}.x::before{width:15px;height:15px;right:2px;top:2px}.x::after{width:9px;height:9px;right:5px;top:5px}.both>p:first-child{font-size:17.5px}.tg{font-size:15px;gap:10px}.yr h3{font-size:30px}.mo i{font-size:19px}
 #od h2{font-size:20px!important}.ui{font-size:14px}.mo2 .r{font-size:13px}ol li{grid-template-columns:38px minmax(0,1fr);padding-bottom:20px}ol li:before{font-size:34px}.sees li{padding:7px 0}input,select,textarea{font-size:16px;min-height:48px}#kawa h3{font-size:19px!important}#ekrany>p,footer{font-size:14px!important}}
 @media(max-width:374px){.btn{font-size:15px;padding:0 14px}}
 </style>
@@ -189,11 +208,15 @@ figure{position:relative;overflow:hidden;background:#fff}figure svg{display:bloc
   });
 
   // Shutter demo: a photo appears on the phone, then its copy flies to the folder of its date.
-  const SCENES = ["city", "cake", "mtn", "snow", "cat", "sea"];
+  const SCENES = ["city", "dog", "coffee", "rainbow", "autumn", "fire", "pizza", "balloon", "flower", "bike"];
   const two = n => String(n).padStart(2, "0"), calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const blank = $("roll").firstElementChild.cloneNode(true);
   let shots = 0;
-  const photo = (scene, stamp) => {
-    const f = $("roll").firstElementChild.cloneNode(true);
+  // One-letter Polish words stay with the next word, as in the rest of the page.
+  const tell = (id, pl, en) => { $(id).querySelector("[lang=pl]").textContent = pl.replace(/ ([zwi]) /g, " $1 "); $(id).querySelector("[lang=en]").textContent = en; };
+  const photo = (scene, stamp, key) => {
+    const f = blank.cloneNode(true);
+    f.dataset.p = key;
     f.querySelector("use").setAttribute("href", "#" + scene);
     f.querySelector("b").textContent = stamp;
     return f;
@@ -218,17 +241,17 @@ figure{position:relative;overflow:hidden;background:#fff}figure svg{display:bloc
   };
   $("shot").addEventListener("click", () => {
     const now = new Date(), d = two(now.getDate()), m = two(now.getMonth() + 1), y = now.getFullYear();
-    const scene = SCENES[shots++ % SCENES.length];
-    const a = photo(scene, `${d}.${m}.${String(y).slice(2)}`);
+    const scene = SCENES[shots++ % SCENES.length], key = "shot-" + shots;
+    const a = photo(scene, `${d}.${m}.${String(y).slice(2)}`, key);
     $("roll").prepend(a);
-    $("roll").lastElementChild.remove();
-    const mo = folder(y, m), box = mo.lastElementChild, b = photo(scene, `${d}.${m}`);
+    if ($("roll").children.length > 4) $("roll").lastElementChild.remove();
+    const mo = folder(y, m), box = mo.lastElementChild, b = photo(scene, `${d}.${m}`, key);
     box.prepend(b);
     if (box.children.length > 6) box.lastElementChild.remove();
     document.querySelectorAll(".mo.hit").forEach(e => e.classList.remove("hit"));
     const done = () => {
       mo.classList.add("hit");
-      $("where").textContent = root.dataset.l === "en" ? `Saved in ${y}/${m}` : `Zapisane w ${y}/${m}`;
+      tell("where", `Zapisane w ${y}/${m}.`, `Saved in ${y}/${m}.`);
     };
     if (calm || !b.animate) { done(); return; }
     const p = a.getBoundingClientRect(), q = b.getBoundingClientRect();
@@ -239,6 +262,40 @@ figure{position:relative;overflow:hidden;background:#fff}figure svg{display:bloc
       { transform: "none", transformOrigin: "0 0" },
     ], { duration: 750, delay: 180, easing: "cubic-bezier(.3,.1,.2,1)", fill: "backwards" }).onfinish = done;
   });
+
+  // Red X: the photo goes at once; its twin on the other side follows a moment later if that switch is on.
+  const vanish = f => {
+    if (calm || !f.animate) { f.remove(); return; }
+    f.style.pointerEvents = "none";
+    f.animate([{ transform: "none", opacity: 1 }, { transform: "scale(.4)", opacity: 0 }], { duration: 240, easing: "ease-in", fill: "forwards" }).onfinish = () => f.remove();
+  };
+  $("top").addEventListener("click", ev => {
+    const x = ev.target.closest(".x");
+    if (!x) return;
+    const f = x.parentElement, onPhone = !!f.closest("#roll"), key = f.dataset.p;
+    const twin = [...(onPhone ? $("od") : $("roll")).querySelectorAll("figure")].find(e => e.dataset.p === key);
+    const follow = $(onPhone ? "p2c" : "c2p").getAttribute("aria-checked") === "true";
+    delete f.dataset.p;
+    vanish(f);
+    const note = onPhone ? "tip" : "where";
+    if (!twin) { tell(note, "Usunięte w OneDrive. W telefonie już go nie było.", "Deleted in OneDrive. It was no longer on the phone."); return; }
+    if (!follow) {
+      if (onPhone) tell(note, "Usunięte w telefonie. Kopia w OneDrive została.", "Deleted on the phone. The backup in OneDrive stays.");
+      else tell(note, "Usunięte w OneDrive. Zdjęcie w telefonie zostało.", "Deleted in OneDrive. The photo stays on the phone.");
+      return;
+    }
+    if (onPhone) tell(note, "Usunięte w telefonie, za chwilę zniknie z OneDrive…", "Deleted on the phone, OneDrive follows in a moment…");
+    else tell(note, "Usunięte w OneDrive, za chwilę zniknie z telefonu…", "Deleted in OneDrive, the phone follows in a moment…");
+    twin.classList.add("bye");
+    setTimeout(() => {
+      vanish(twin);
+      if (onPhone) tell(note, "Usunięte po obu stronach. Kopia jest w koszu OneDrive.", "Deleted on both sides. The backup is in the OneDrive recycle bin.");
+      else tell(note, "Usunięte po obu stronach.", "Deleted on both sides.");
+    }, 1100);
+  });
+  ["p2c", "c2p"].forEach(id => $(id).addEventListener("click", () => {
+    $(id).setAttribute("aria-checked", $(id).getAttribute("aria-checked") !== "true");
+  }));
 
   // On the live site: point the buttons straight at the newest APK and show its version.
   // If GitHub does not answer, they keep opening the releases page.
